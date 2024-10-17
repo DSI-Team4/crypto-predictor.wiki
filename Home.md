@@ -1,5 +1,8 @@
 Welcome to the dsi-team4-project wiki!
 
+Riseup scratchpad:
+https://pad.riseup.net/p/H9d3HHx6M4Qwnss_R_vq-keep
+
 # Tasks
 * Setup github file structure [Ryan]
 * Write up business plan / project plan [Hosein]
