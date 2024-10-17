@@ -12,6 +12,14 @@ https://pad.riseup.net/p/H9d3HHx6M4Qwnss_R_vq-keep
 
 * Come up with more ways to predict future prices (e.g. including volume etc) [TBD]
 
+***
+
+# Coding Resources
+
+* [Plotly](https://plotly.com)
+
+***
+
 # Technical Analysis Resources
 
 * [Technical Analysis: Getting Started (Babson)](https://www.babson.edu/media/babson/assets/cutler-center/Introduciton-to-Technical-Analysis.pdf)
