@@ -12,25 +12,25 @@ https://docs.google.com/spreadsheets/d/1f1W0ajYfqd-hb4FAbo9ugRi1Yaymfrn_RdIZ2_wh
 
 # Tasks
 - [x] Setup initial github file structure [Ryan]
-- [] Write up business plan / project plan [Hosein]
-- [] Write a program to transform the data [Dayaram]
-- [] Write a program to do regression on the data[Mung]
-- [] Visualize Transformed Data - figure out how to present the end result [Obinna]
-- [] Come up with more ways to predict future prices (e.g. including volume etc) [TBD]
-- [] Build additional models
-    - [] Deep learning model
-- [] Expend first model to include other coins
-- [] Additional model similar to first model but run across all coins together
-- [] better analysis of results
-    - [] graph of actual price vs predicted price over time [Daya]
-- [] buy/sell confidence level - deviation?
-- [] Present a table of buy/sell signal of all coins for the next day [TBD]
-- [] instead price prediction, look into settting output variable as buy/sell/hold and turn this into classification problem [Ryan]
+- [ ] Write up business plan / project plan [Hosein]
+- [ ] Write a program to transform the data [Dayaram]
+- [ ] Write a program to do regression on the data[Mung]
+- [ ] Visualize Transformed Data - figure out how to present the end result [Obinna]
+- [ ] Come up with more ways to predict future prices (e.g. including volume etc) [TBD]
+- [ ] Build additional models
+    - [ ] Deep learning model
+- [ ] Expend first model to include other coins
+- [ ] Additional model similar to first model but run across all coins together
+- [ ] better analysis of results
+    - [ ] graph of actual price vs predicted price over time [Daya]
+- [ ] buy/sell confidence level - deviation?
+- [ ] Present a table of buy/sell signal of all coins for the next day [TBD]
+- [ ] instead price prediction, look into settting output variable as buy/sell/hold and turn this into classification problem [Ryan]
 
 # Deliverables
-- [] Upload all code and documentation to GitHub repo
-- [] 3-5 mins video (per individual)
-- [] slides for live presentation
+- [ ] Upload all code and documentation to GitHub repo
+- [ ] 3-5 mins video (per individual)
+- [ ] slides for live presentation
 
 # Additional stuff to look into
 - longer term price prediction (instead of just next day prediction)
