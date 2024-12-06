@@ -8,16 +8,22 @@ https://docs.google.com/spreadsheets/d/1f1W0ajYfqd-hb4FAbo9ugRi1Yaymfrn_RdIZ2_wh
 
 # Topis for discussion
 - availability to meet on Friday to finish up the project
+    - H - 8pm-
+    - D - 6-7pm
+    - M - 4-8pm
+    - R - 4-9pm
+
 - name for repo to replace "team-4-project"
 
 # Tasks
 - [x] Setup initial github file structure [Ryan]
 - [ ] Write up business plan / project plan [Hosein]
-- [ ] Write a program to transform the data [Dayaram]
-- [ ] Write a program to do regression on the data[Mung]
+- [x] Write a program to transform the data [Dayaram]
+- [x] Write a program to do regression on the data[Mung]
 - [ ] Visualize Transformed Data - figure out how to present the end result [Obinna]
-- [ ] Come up with more ways to predict future prices (e.g. including volume etc) [TBD]
 - [ ] Build additional models
+    - [x] KNN regression model
+    - [x] linear regression model
     - [ ] Deep learning model
 - [ ] Expend first model to include other coins
 - [ ] Additional model similar to first model but run across all coins together
