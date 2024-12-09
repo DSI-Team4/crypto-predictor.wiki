@@ -25,13 +25,21 @@
 
 ***
 
-# Coding Resources
+# Resources
+
+## DSI
+
+[DSI Team Project tracker](https://docs.google.com/spreadsheets/d/1f1W0ajYfqd-hb4FAbo9ugRi1Yaymfrn_RdIZ2_whT24/edit?gid=0#gid=0)
+
+## Coding Resources
 
 * [Plotly](https://plotly.com)
 
-***
+## Trading / Technical Analysis Resources
 
-# Technical Analysis Resources
+* [How to Trade Using Time Series (Youtube)](https://www.youtube.com/watch?v=khsKwDNTH_I)
+
+* [What are Autoregressive (AR) Models (Youtube)](https://www.youtube.com/watch?v=Mc6sBAUdDP4&t=43s)
 
 * [Technical Analysis: Getting Started (Babson)](https://www.babson.edu/media/babson/assets/cutler-center/Introduciton-to-Technical-Analysis.pdf)
     * Key points:
@@ -40,6 +48,6 @@
         * MACD (signal)
         * Bollinger Bands (signal)
 
-# Additional References
+## Machine Learning
 
-[DSI Team Project tracker](https://docs.google.com/spreadsheets/d/1f1W0ajYfqd-hb4FAbo9ugRi1Yaymfrn_RdIZ2_whT24/edit?gid=0#gid=0)
+* [Mastering Stock Price Prediction Using Deep Learning Models: A Comprehensive Guide (Medium)](https://medium.com/@sohelrana.aiubPro/mastering-stock-price-prediction-using-deep-learning-models-a-comprehensive-guide-8884df010030)
