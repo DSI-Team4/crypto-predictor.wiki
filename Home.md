@@ -7,7 +7,7 @@
 - [x] Build additional models (KNN / linear regression / deep learning)
 - [x] Expend first model to include other coins
 - [x] graph of actual price vs predicted price over time
-- [ ] Glose PR [#6](https://github.com/ryyeh/dsi-team4-project/pull/6) [Daya]
+- [x] Glose PR [#6](https://github.com/ryyeh/dsi-team4-project/pull/6) [Daya]
 - [ ] Backport changes from PR [#9](https://github.com/ryyeh/dsi-team4-project/pull/9) to PR [#6](https://github.com/ryyeh/dsi-team4-project/pull/6) [Ryan]
 - [ ] Remove temporary linear regression model (committed via PR [#9](https://github.com/ryyeh/dsi-team4-project/pull/9))after PR #6 is closed [Ryan]
 - [ ] Update deep learning model to include RMSE
