@@ -10,7 +10,7 @@
 - [x] Glose PR [#6](https://github.com/ryyeh/dsi-team4-project/pull/6)
 - [x] Backport changes from PR [#9](https://github.com/ryyeh/dsi-team4-project/pull/9) to PR [#6](https://github.com/ryyeh/dsi-team4-project/pull/6)
 - [x] Remove temporary linear regression model (committed via PR [#9](https://github.com/ryyeh/dsi-team4-project/pull/9))after PR #6 is closed
-- [ ] Update deep learning model to include RMSE
+- [x] Update deep learning model to include RMSE
 - [ ] Rename repo from 'dsi-team4-project' to 'crypto-price-prediction' [Ryan]
 
 # Future Enhancements
